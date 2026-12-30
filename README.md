@@ -4,6 +4,7 @@
 
 **Web & Mobile Developer | 42 Common Core Graduate — Looking for an internship/work-study**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-yannickcandela.com-FF5A2B?style=flat-square)](https://yannickcandela.com/en/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yannick-candela)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yannick.candela@gmail.com)
 [![42](https://img.shields.io/badge/42-Wip06-000000?style=flat-square&logo=42&logoColor=white)](https://github.com/Wip06)
@@ -14,7 +15,7 @@
 
 ## About
 
-Common core graduate of **École 42**, currently looking for an internship or work-study position in web and mobile development. I enjoy building interfaces and applications that are clean, fast, and intuitive — with a strong foundation in low-level programming that shapes how I think about performance and architecture.
+Common core graduate of **École 42**, currently looking for an internship or work-study position in any area of tech: development, cloud, cybersecurity, AI, project management. I enjoy building interfaces and applications that are clean, fast, and intuitive — with a strong foundation in low-level programming that shapes how I think about performance and architecture.
 
 ---
 
