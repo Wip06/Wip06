@@ -2,7 +2,7 @@
 
 # Yannick Candela
 
-**Web & Mobile Developer | 42 Common Core Graduate — Looking for an internship/work-study**
+**Developer | 42 Common Core Graduate — Looking for an internship/work-study**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yannickcandela.com-FF5A2B?style=flat-square)](https://yannickcandela.com/en/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yannick-candela)
